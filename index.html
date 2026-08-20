@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora Moderna</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="calculator-card">
+      <h1>CALCULADORA</h1>
+
+      <form class="inputs-container">
+        <input type="number" id="num1" placeholder="Primer número" />
+        <input type="number" id="num2" placeholder="Segundo número" />
+      </form>
+
+      <div class="buttons-grid">
+        <button type="button" onclick="sumar()">+</button>
+        <button type="button" onclick="restar()">-</button>
+        <button type="button" onclick="multiplicar()">×</button>
+        <button type="button" onclick="dividir()">÷</button>
+        <button type="button" onclick="potencia()">^</button>
+        <button type="button" onclick="raizCuadrada()">√</button>
+      </div>
+
+      <div class="resultado-container">
+        <label for="resultado">Resultado</label>
+        <input type="text" id="resultado" placeholder="0" readonly />
+      </div>
+    </div>
+
+    <script src="java.js"></script>
+  </body>
+</html>
